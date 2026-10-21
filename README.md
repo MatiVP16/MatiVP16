@@ -1,7 +1,9 @@
-## Bienvenido a mi perfil!! 👋
+## ¡Bienvenido a mi perfil! 👋
 
-Soy Licenciado en Ciencias Sociales con mayor en Relaciones Internacionales y minor en Hisotoria del Mundo
+Soy Matías Villalobos Puga, licenciado en Ciencias Sociales, con major en Relaciones Internacionales y minor en Historia del Mundo.
 
-Actualmente estoy realizando una pasantía en el Ministerio de Relaciones Exteriores en la Division de Seguridad Internacional y Humana
+Realicé una pasantía de cinco meses en el Ministerio de Relaciones Exteriores de Chile, específicamente en la División de Seguridad Internacional y Humana, donde adquirí experiencia en temas vinculados a las relaciones internacionales y la seguridad internacional.
 
-Además empecé en el segundo semestre de 2026 el Magister en Ciencia Política mencion en Relaciones Internacionales
+Actualmente, curso el Magíster en Ciencia Política, mención Relaciones Internacionales, que inicié durante el segundo semestre de 2026.
+
+Me interesan especialmente las relaciones internacionales, la seguridad internacional y el análisis político, además del uso de herramientas de análisis de datos aplicadas a las ciencias sociales.
